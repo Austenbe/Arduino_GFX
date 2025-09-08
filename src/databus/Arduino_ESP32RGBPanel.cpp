@@ -75,7 +75,7 @@ uint16_t *Arduino_ESP32RGBPanel::getFrameBuffer(int16_t w, int16_t h)
       .bounce_buffer_size_px = _bounce_buffer_size_px,
 #endif
       .sram_trans_align = 8,
-      .dma_burst_size = 64,
+      .dma_burst_size = _dma_burst_size,
       .hsync_gpio_num = _hsync,
       .vsync_gpio_num = _vsync,
       .de_gpio_num = _de,
