@@ -91,6 +91,8 @@ public:
 
   uint16_t *getFrameBuffer(int16_t w, int16_t h);
 
+  esp_lcd_panel_handle_t _panel_handle = NULL;
+
 protected:
 private:
   int32_t _speed;
@@ -114,7 +116,6 @@ private:
   size_t _bounce_buffer_size_px;
   size_t _dma_burst_size;
 
-  esp_lcd_panel_handle_t _panel_handle = NULL;
 };
 
 #endif // #if defined(ESP32) && (CONFIG_IDF_TARGET_ESP32S3)
